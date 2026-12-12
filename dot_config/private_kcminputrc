@@ -27,5 +27,9 @@ NaturalScroll=true
 [Libinput][7847][2311][SEMITEK USB-HID Gaming Keyboard]
 ScrollMethod=0
 
+[Libinput][9580][8200][HUION Huion Tablet_GS1333]
+Enabled=false
+
 [Mouse]
 cursorSize=48
+cursorTheme=aero-drop

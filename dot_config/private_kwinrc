@@ -8,12 +8,11 @@ Number=5
 Rows=1
 
 [Effect-aeroglassblur]
-AccentColorGroup=5
-AccentColorName=106
-AeroBrightness=60
-AeroHue=157
-AeroIntensity=86
-AeroSaturation=30
+AccentColorGroup=6
+AccentColorName=112
+AeroBrightness=0
+AeroIntensity=163
+AeroSaturation=0
 BasicColorization=true
 BlurDocks=true
 BlurMenus=true
@@ -54,6 +53,12 @@ RoundedCornersAntialiasing=0
 TopCornerRadius=15
 WindowClasses=
 
+[Effect-shakecursor]
+Magnification=10
+
+[Effect-zoom]
+UsePatternUpscaler=false
+
 [Input]
 TabletMode=off
 
@@ -62,12 +67,23 @@ CommandAll2=Minimize
 
 [Plugins]
 aeroglassblurEnabled=true
-aeroshell-thumbnailsEnabled=false
-better_blur_dxEnabled=true
-blurEnabled=false
+aeroglideEnabled=true
+blurEnabled=true
 contrastEnabled=false
+dialogparentEnabled=false
+dimscreenaeroEnabled=true
+fadingpopupsEnabled=false
 krohnkiteEnabled=true
 kwin4_effect_geometry_changeEnabled=true
+libkwin_effect_smodsnapEnabled=true
+loginEnabled=false
+logoutEnabled=false
+maximizeEnabled=false
+scaleEnabled=false
+smodglowEnabled=true
+smodpeekeffectEnabled=true
+squashEnabled=false
+windowapertureEnabled=false
 
 [Script-krohnkite]
 floatingClass=maliit-keyboard,maliit,onboard,mpv
@@ -84,6 +100,10 @@ padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
 [Tiling][0ebfee0a-d1da-488c-adf9-43c3364c4667][66a2f460-af48-440d-aff1-6cb9c0e38476]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
+[Tiling][0ebfee0a-d1da-488c-adf9-43c3364c4667][6cedca47-0041-4846-99c2-8577999e8699]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
@@ -132,6 +152,10 @@ padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
 [Tiling][21b8a60a-5493-4dc5-b92d-aa1029a0025a][66a2f460-af48-440d-aff1-6cb9c0e38476]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
+[Tiling][21b8a60a-5493-4dc5-b92d-aa1029a0025a][6cedca47-0041-4846-99c2-8577999e8699]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
@@ -223,6 +247,10 @@ tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"wi
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
+[Tiling][bd0a36bd-0d05-44ee-97e8-7029f0f30311][6cedca47-0041-4846-99c2-8577999e8699]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
 [Tiling][bd0a36bd-0d05-44ee-97e8-7029f0f30311][8ef4fd04-bc00-4d8e-9a17-0f65e23c660d]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
@@ -251,6 +279,10 @@ tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"wi
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
+[Tiling][c33a3b73-919d-46fb-b3ba-f2ccf664f2d7][6cedca47-0041-4846-99c2-8577999e8699]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
 [Tiling][c33a3b73-919d-46fb-b3ba-f2ccf664f2d7][8ef4fd04-bc00-4d8e-9a17-0f65e23c660d]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
@@ -276,6 +308,10 @@ padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
 [Tiling][d9d0ef43-cb59-4d4f-9023-e4f508e6c828][66a2f460-af48-440d-aff1-6cb9c0e38476]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
+[Tiling][d9d0ef43-cb59-4d4f-9023-e4f508e6c828][6cedca47-0041-4846-99c2-8577999e8699]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
@@ -308,11 +344,17 @@ ElectricBorderMaximize=false
 ElectricBorderTiling=false
 FocusPolicy=FocusFollowsMouse
 FocusStealingPreventionLevel=0
+NextFocusPrefersMouse=true
 TitlebarDoubleClickCommand=Nothing
 WindowSnapZone=0
 
 [Xwayland]
 Scale=1
+XwaylandEisNoPromptApps=xembedsniproxy,python
 
 [org.kde.kdecoration2]
+BorderSize=None
+BorderSizeAuto=false
 ButtonsOnRight=H_IX
+library=org.smod.smod
+theme=SMOD

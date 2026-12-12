@@ -1,6 +1,6 @@
 [ColorEffects:Disabled]
 ChangeSelectionColor=
-Color=56,56,56
+Color=112,111,110
 ColorAmount=0
 ColorEffect=0
 ContrastAmount=0.65
@@ -10,118 +10,112 @@ IntensityAmount=0.1
 IntensityEffect=2
 
 [ColorEffects:Inactive]
-ChangeSelectionColor=true
+ChangeSelectionColor=false
 Color=112,111,110
 ColorAmount=0.025
 ColorEffect=2
 ContrastAmount=0.1
 ContrastEffect=2
-Enable=false
+Enable=true
 IntensityAmount=0
 IntensityEffect=0
 
 [Colors:Button]
-BackgroundAlternate=114,193,235
-BackgroundNormal=240,240,240
-DecorationFocus=61,174,233
-DecorationHover=61,174,233
-ForegroundActive=61,174,233
-ForegroundInactive=140,140,140
-ForegroundLink=45,127,170
-ForegroundNegative=218,68,83
-ForegroundNeutral=198,92,0
-ForegroundNormal=0,0,0
-ForegroundPositive=39,174,96
-ForegroundVisited=128,0,128
+BackgroundAlternate=141,143,146
+BackgroundNormal=230,230,230
+DecorationFocus=104,107,111
+DecorationHover=104,107,111
+ForegroundActive=104,107,111
+ForegroundInactive=136,135,134
+ForegroundLink=76,78,81
+ForegroundNegative=191,3,3
+ForegroundNeutral=176,128,0
+ForegroundNormal=20,19,18
+ForegroundPositive=0,110,40
+ForegroundVisited=100,74,155
 
 [Colors:Complementary]
-BackgroundAlternate=59,64,69
-BackgroundNormal=49,54,59
-DecorationFocus=61,174,233
-DecorationHover=61,174,233
-ForegroundActive=61,174,233
-ForegroundInactive=175,176,179
-ForegroundLink=61,174,233
-ForegroundNegative=231,76,60
-ForegroundNeutral=253,188,75
-ForegroundNormal=239,240,241
-ForegroundPositive=46,204,113
-ForegroundVisited=61,174,230
+DecorationFocus=104,107,111
+DecorationHover=104,107,111
+ForegroundActive=104,107,111
+ForegroundLink=196,198,202
 
 [Colors:Selection]
-BackgroundAlternate=119,198,239
-BackgroundNormal=119,198,239
-DecorationFocus=61,174,233
-DecorationHover=61,174,233
-ForegroundActive=61,174,233
+BackgroundAlternate=149,151,154
+BackgroundNormal=149,151,154
+DecorationFocus=104,107,111
+DecorationHover=104,107,111
+ForegroundActive=104,107,111
 ForegroundInactive=0,0,0
-ForegroundLink=45,127,170
-ForegroundNegative=176,55,69
-ForegroundNeutral=246,116,0
+ForegroundLink=196,198,202
+ForegroundNegative=156,14,14
+ForegroundNeutral=255,221,0
 ForegroundNormal=0,0,0
-ForegroundPositive=23,104,57
-ForegroundVisited=128,0,128
+ForegroundPositive=128,255,128
+ForegroundVisited=100,74,155
 
 [Colors:Tooltip]
-BackgroundAlternate=77,77,77
-BackgroundNormal=255,255,225
-DecorationFocus=61,174,233
-DecorationHover=61,174,233
-ForegroundActive=61,174,233
-ForegroundInactive=140,140,140
-ForegroundLink=45,127,170
-ForegroundNegative=218,68,83
-ForegroundNeutral=246,116,0
-ForegroundNormal=0,0,0
-ForegroundPositive=39,174,96
-ForegroundVisited=127,140,141
+BackgroundAlternate=0,0,0
+BackgroundNormal=0,0,0
+DecorationFocus=104,107,111
+DecorationHover=104,107,111
+ForegroundActive=104,107,111
+ForegroundInactive=225,225,225
+ForegroundLink=196,198,202
+ForegroundNegative=191,3,3
+ForegroundNeutral=176,128,0
+ForegroundNormal=255,255,255
+ForegroundPositive=0,110,40
+ForegroundVisited=100,74,155
 
 [Colors:View]
-BackgroundAlternate=247,247,247
+BackgroundAlternate=240,240,240
 BackgroundNormal=255,255,255
-DecorationFocus=61,174,233
-DecorationHover=61,174,233
-ForegroundActive=61,174,233
-ForegroundInactive=140,140,140
-ForegroundLink=45,127,170
-ForegroundNegative=218,68,83
-ForegroundNeutral=246,116,0
-ForegroundNormal=0,0,0
-ForegroundPositive=39,174,96
-ForegroundVisited=128,0,128
+DecorationFocus=104,107,111
+DecorationHover=104,107,111
+ForegroundActive=104,107,111
+ForegroundInactive=136,135,134
+ForegroundLink=104,107,111
+ForegroundNegative=191,3,3
+ForegroundNeutral=176,128,0
+ForegroundNormal=20,19,18
+ForegroundPositive=0,110,40
+ForegroundVisited=100,74,155
 
 [Colors:Window]
-BackgroundAlternate=227,227,227
-BackgroundNormal=240,240,240
-DecorationFocus=61,174,233
-DecorationHover=61,174,233
-ForegroundActive=61,174,233
-ForegroundInactive=140,140,140
-ForegroundLink=45,127,170
-ForegroundNegative=218,68,83
-ForegroundNeutral=246,116,0
-ForegroundNormal=0,0,0
-ForegroundPositive=39,174,96
-ForegroundVisited=128,0,128
+BackgroundAlternate=220,220,220
+BackgroundNormal=220,220,220
+DecorationFocus=104,107,111
+DecorationHover=104,107,111
+ForegroundActive=104,107,111
+ForegroundInactive=136,135,134
+ForegroundLink=76,78,81
+ForegroundNegative=191,3,3
+ForegroundNeutral=176,128,0
+ForegroundNormal=20,19,18
+ForegroundPositive=0,110,40
+ForegroundVisited=100,74,155
 
 [General]
-AccentColor=61,174,233
-ColorSchemeHash=66d3cfbc92419e060c6b68379c1479900832a5a9
-LastUsedCustomAccentColor=61,174,233
+AccentColor=104,107,111
+ColorScheme=KvRoughGlass
+ColorSchemeHash=8693fc77344945b85b9d5f8668ba2097f46135f4
+LastUsedCustomAccentColor=104,107,111
 UseSystemBell=true
 XftAntialias=true
 XftHintStyle=hintslight
 XftSubPixel=rgb
-font=Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
-menuFont=Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
-smallestReadableFont=Segoe UI,8,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
-toolBarFont=Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+font=Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0
+menuFont=Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0
+smallestReadableFont=Segoe UI,8,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0
+toolBarFont=Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0
 
 [KDE]
 DefaultLightLookAndFeel=authui7
 LookAndFeelPackage=authui7
-contrast=4
+contrast=0
 frameContrast=0.2
+widgetStyle=kvantum
 
 [KFileDialog Settings]
 Allow Expansion=false
@@ -136,7 +130,7 @@ Show hidden files=true
 Sort by=Name
 Sort directories first=true
 Sort hidden files last=false
-Sort reversed=true
+Sort reversed=false
 Speedbar Width=140
 View Style=DetailTree
 
@@ -175,10 +169,10 @@ Theme=Windows 7
 ToolButtonStyle=NoText
 
 [WM]
-activeBackground=153,180,209
-activeBlend=185,209,234
-activeFont=Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+activeBackground=220,220,220
+activeBlend=220,220,220
+activeFont=Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0
 activeForeground=0,0,0
-inactiveBackground=191,205,219
-inactiveBlend=215,228,242
-inactiveForeground=67,78,84
+inactiveBackground=220,220,220
+inactiveBlend=75,71,67
+inactiveForeground=100,100,100
